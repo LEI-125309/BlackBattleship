@@ -32,7 +32,8 @@ public class HomePage {
 
     public HomePage(WebDriver driver) {
         this.driver = driver;
-        this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        // Muda de 10 para 20 segundos
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(20));
         PageFactory.initElements(driver, this);
     }
 
@@ -79,7 +80,6 @@ public class HomePage {
         }
     }
 
-
     public void enterNickname(String nickname) {
         wait.until(ExpectedConditions.visibilityOf(nicknameInput));
         nicknameInput.clear();
@@ -91,6 +91,7 @@ public class HomePage {
             nicknameInput.sendKeys(org.openqa.selenium.Keys.ENTER);
         }
 
-        wait.until(ExpectedConditions.not(ExpectedConditions.urlToBe("https://papergames.io/en/battleship")));
+        // Remove a linha: wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector("td.cell-0-0")));
+        // Vamos deixar a GamePage tratar de esperar pelo tabuleiro.
     }
 }

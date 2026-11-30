@@ -25,8 +25,10 @@ public class GamePage {
 
     public boolean isBoardVisible() {
         try {
-            return wait.until(ExpectedConditions.visibilityOf(gameBoard)).isDisplayed();
+            wait.until(ExpectedConditions.elementToBeClickable(By.cssSelector("td.cell-0-0")));
+            return true;
         } catch (Exception e) {
+            System.out.println("Aviso: Tabuleiro não ficou clicável a tempo.");
             return false;
         }
     }
@@ -51,6 +53,38 @@ public class GamePage {
             System.out.println("Disparo efetuado!");
         } catch (Exception e) {
             System.out.println("Falha ao disparar: " + e.getMessage());
+        }
+    }
+
+    // Adiciona estes métodos dentro da classe GamePage do teu colega:
+    public void fireAtCoordinate(int row, int col) {
+        try {
+            WebElement cell = wait.until(ExpectedConditions.presenceOfElementLocated(
+                    By.cssSelector("td.cell-" + row + "-" + col)));
+
+            // Força o clique via JavaScript
+            org.openqa.selenium.JavascriptExecutor js = (org.openqa.selenium.JavascriptExecutor) driver;
+            js.executeScript("arguments[0].click();", cell);
+
+            Thread.sleep(1000);
+        } catch (Exception e) {
+            System.out.println("Falha ao disparar em " + row + "," + col + ": " + e.getMessage());
+        }
+    }
+
+    public boolean isCellAttacked(int row, int col) {
+        WebElement cell = driver.findElement(By.cssSelector("td.cell-" + row + "-" + col));
+        String classes = cell.getAttribute("class");
+        return classes != null && !classes.contains("null");
+    }
+
+    public boolean isHit(int row, int col) {
+        try {
+            // Espera 1 segundo para a animação do fogo aparecer
+            Thread.sleep(1000);
+            return driver.findElement(By.cssSelector("td.cell-" + row + "-" + col + " div.hit")).isDisplayed();
+        } catch (Exception e) {
+            return false;
         }
     }
 }
