@@ -1,0 +1,736 @@
+{
+  "id": "9517c488-52d9-4246-a27d-1c6883aa09b4",
+  "version": "2.0",
+  "name": "TestSuite_127523",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "98400845-d3c6-49aa-be4c-f7113d1a8ea2",
+    "name": "UserStoryTest9",
+    "commands": [{
+      "id": "3412963e-7506-4da7-8262-458247f1866b",
+      "comment": "",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fe3283c2-5462-4d1e-a97c-1bf58bc9d77a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "552x694",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b342816d-02d7-4bcc-96bb-003d07381a8e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fc-cta-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "5d5fb295-2c8a-4307-9b7f-756542f1c601",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9752e2e0-7f7e-49c8-8b35-2d1fc4b851a0",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ffafb485-1582-4348-bbf5-317c8e1f9c5c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "79286f97-f754-4c57-8286-9acc47478b77",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0622b5e8-1598-4ef3-9cdb-27e4f6db9040",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(1) .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(1) .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "25418cc6-12bd-41c8-898b-ba3d8861abc8",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(1) .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(1) .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cf33d696-acf9-4e2d-ac57-f3992f5b663b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.col-lg-9",
+      "targets": [
+        ["css=.col-lg-9", "css:finder"],
+        ["xpath=//div/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8b0d98e4-3f1b-4022-a589-cecb5a0b5b30",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"],
+        ["xpath=//span[contains(.,'Play vs robot')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0b1b1700-6027-4fb8-88d6-db07acc96f93",
+      "comment": "",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "diego"
+    }, {
+      "id": "d2bc2ea7-181c-4943-8b2e-f34fe8171cde",
+      "comment": "",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "57f6979e-726f-4dd3-b9dc-d782e194d1c4",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "979e42e0-25c3-4a58-b622-406b428af445",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "83bad0b2-9a5b-418a-920c-00100967362b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a2c28566-521b-4dc8-a61b-18f3d5992425",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f0a2be68-6267-4553-b3e2-ba9891062995",
+      "comment": "",
+      "command": "click",
+      "target": "css=.d0dC4yb9mK0Wlo2N7owc > div",
+      "targets": [
+        ["css=.d0dC4yb9mK0Wlo2N7owc > div", "css:finder"],
+        ["xpath=//div[@id='slot-video']/span/span/div", "xpath:idRelative"],
+        ["xpath=//div/span/span/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e4cca70a-be37-45bd-987b-0ff949e16686",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7279a678-7d70-422b-bc05-caa0957efc75",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "cf32c6bb-ea36-4da4-bdc1-6c33a578223b",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3)",
+      "targets": [
+        ["css=.weapon-button:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e98fd395-8b25-4260-bb36-4cb6b95cde88",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.weapon-button:nth-child(3)",
+      "targets": [
+        ["css=.weapon-button:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5140f8f5-acb8-4bb5-9f95-bebd1229f855",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=//img[@alt='missile']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ffdabee6-f01f-424c-b3ec-7962b1a0047d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=//img[@alt='missile']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6b50c140-9176-4b64-ba76-bef8069043b9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-6-7 > .intersection",
+      "targets": [
+        ["css=.cell-6-7 > .intersection", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e7e64009-ee51-48c2-9093-ebeaba573e01",
+      "comment": "",
+      "command": "click",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=//img[@alt='default']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[4]/img", "xpath:idRelative"],
+        ["xpath=//button[4]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ba850edc-08cd-4eac-a07f-d933ea55e04f",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b6d03653-c956-4a0f-9c7a-ea6b38c01410",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e82d9be8-ff48-42e0-9efe-c450f479f071",
+      "comment": "Validar o aparecimento de um presente no tabuleiro do adversário.",
+      "command": "assertElementPresent",
+      "target": "css=.fa-question",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bd511f6d-e522-4807-84c7-d46ebd7b1334",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question > path",
+      "targets": [
+        ["css=.fa-question > path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "1d8faff6-d086-4a1c-acad-67b7d2bdcebf",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3)",
+      "targets": [
+        ["css=.weapon-button:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "47fdbd15-bf7a-4948-8bcf-6e6add74c698",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "2acccb09-0a2e-45c6-badd-ef10a65a45dc",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "9b7ba955-3e9e-4d33-b37b-2ec90d8a3645",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "86932585-1ef1-4434-817c-37ed5d830ba9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "1333b9c8-7646-4a19-b810-3319f223827a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "2a87980a-8871-407a-b703-c268c592975f",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3af05918-aff0-4c49-a72c-a098b4454628",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "9907ea5c-b3d4-4ca6-819b-eed5ca995c85",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b96d8cab-48d3-4226-839e-1dc9714a6b4a",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4d661d25-c0bf-4ecb-ab3d-f53cdb9189a8",
+      "comment": "",
+      "command": "click",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=//img[@alt='default']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[4]/img", "xpath:idRelative"],
+        ["xpath=//button[4]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e9da7da0-e3ff-4a64-85c0-6f85eef770de",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e60a8286-1f16-4d8a-ba5d-63984eb538e2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "fffee639-2865-4997-a9b9-ee00695b8000",
+      "comment": "",
+      "command": "click",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=//img[@alt='default']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[4]/img", "xpath:idRelative"],
+        ["xpath=//button[4]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "03cae496-0ac0-4e5d-a491-735e8fbd3924",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d7ddd3f1-62ac-4c27-b33f-442539cc6880",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "557f4afd-3a2e-44a3-a8fe-c1cdbb62001e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question > path",
+      "targets": [
+        ["css=.fa-question > path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "d64fa2e1-a7e5-45f7-b5b0-ac5686f91f81",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(2) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(2) > img", "css:finder"],
+        ["xpath=(//img[@alt='fragment-bomb'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[2]/img", "xpath:idRelative"],
+        ["xpath=//button[2]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "48d225b7-ab25-4aca-a554-e127e6e0f6d5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "da93933e-5e47-40eb-bc59-62ab4fb3a382",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8d22e17b-d0e4-4313-9581-0247d324c0c4",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "b5d84746-e66c-44dc-832f-517a78f1010c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2d5267f6-9dbc-4a14-93d3-53621f2baf21",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cdb1c54c-95b3-4384-90cf-dcba23b962c8",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6ad2d95c-b204-4244-859e-1931dd523cfd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-1-1 > .intersection",
+      "targets": [
+        ["css=.cell-1-1 > .intersection", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f2ae0bc3-ed30-4d4f-b2e7-cc7a2a802f28",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b57413fc-8996-4a61-9c14-d0f8c3da7419",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"],
+        ["xpath=//button[contains(.,'1')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "2be49290-6292-45f2-bab6-0f73d1e1c6b6",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-4-1 > .intersection",
+      "targets": [
+        ["css=.cell-4-1 > .intersection", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5b9c37ec-40f2-48e2-9416-46d11a395619",
+      "comment": "",
+      "command": "click",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=//img[@alt='default']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[4]/img", "xpath:idRelative"],
+        ["xpath=//button[4]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1d4cac07-aacf-4979-90c2-25d9d7b4dd53",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3)",
+      "targets": [
+        ["css=.weapon-button:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "24b50a4e-7bbb-44ee-bb8b-9580815c8a2e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-7-0 > .hover",
+      "targets": [
+        ["css=.cell-7-0 > .hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "27c92f2f-b334-4176-b116-0e7e3fa0fc44",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1c1dc050-42fd-4d4e-8e6d-de603d151062",
+      "comment": "",
+      "command": "click",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=//img[@alt='default']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[4]/img", "xpath:idRelative"],
+        ["xpath=//button[4]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "046ec211-652a-4b0f-91c9-a7b2ce627fdc",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "250312e2-1244-4fd4-af01-92e87ac06773",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c6a864eb-26c5-427d-bc61-8c6d1b893215",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question",
+      "targets": [
+        ["css=.fa-question", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e86ed274-1cce-4bcd-8496-4a61b6055bc3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.scrollable-flex",
+      "targets": [
+        ["css=.scrollable-flex", "css:finder"],
+        ["xpath=//pg-game-stage/div/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f9877aae-f7c3-4c3a-9705-2d7e4ac0a30d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.scrollable-flex",
+      "targets": [
+        ["css=.scrollable-flex", "css:finder"],
+        ["xpath=//pg-game-stage/div/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5f83ab5e-4d18-40d0-9b5f-1cc10614f280",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-3-8 .target",
+      "targets": [
+        ["css=.cell-3-8 .target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7f53af1a-a1c4-4a9e-8ed7-edf225a1c6af",
+      "comment": "Disparar sobre o ponto de interrogação para recolher um presente.",
+      "command": "click",
+      "target": "css=.fa-question > path",
+      "targets": [
+        ["css=.fa-question > path", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "64a1eaea-8c6e-4538-9f16-bb17aac25cc9",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["98400845-d3c6-49aa-be4c-f7113d1a8ea2"]
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
