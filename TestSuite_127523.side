@@ -722,6 +722,154 @@
       ],
       "value": ""
     }]
+  }, {
+    "id": "8185e751-d0dc-4e41-9e43-b1d24cff338f",
+    "name": "UserStoryTest10",
+    "commands": [{
+      "id": "4559c84b-12a2-4ada-ab8f-9cd0b1079737",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "92c24bf4-6566-4fec-9179-92e113debf9d",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "573x741",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "965820bd-d020-40b8-97c4-867e606a7460",
+      "comment": "",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4306f63c-5f60-4057-9797-5693c5dca22a",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(1) .front",
+      "targets": [
+        ["css=.w-100:nth-child(1) .front", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7b4fe635-d09a-464d-8ca6-53b46fefb31f",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(1) > .btn-lg > .front",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg > .front", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4e9784ec-6f7e-421d-8425-c3d9780f2534",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(1) > .btn-lg .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "eb60a016-15c1-43b4-b5cd-3bd7c0021bd4",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(1) > .btn-lg .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a7c2e118-80c0-4ef4-8689-b1115261c1d6",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "746c73c7-642d-45a2-9713-23949b3bd58b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "51ccce81-9df8-4529-b972-f5ec2674c1bd",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5a6c5f98-7c3a-427d-8114-1dddcdce10a7",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "675e5ff4-1ffe-4b8e-b13d-35f906f0d16c",
+      "comment": "Validar que o Míssil Grande está disponível para utilização.",
+      "command": "assertElementPresent",
+      "target": "css=#player_weapons button:has(img[alt='missile']):not([disabled])",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2882c0cd-6a37-4fd7-afbd-ed4306d21023",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=//img[@alt='missile']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "eb3bc2bb-98a8-4314-8bf5-51f8c3d22d2f",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2796467c-645a-4d6c-bc34-4f865b9e8c50",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-5-4 > .hover",
+      "targets": [
+        ["css=.cell-5-4 > .hover", "css:finder"]
+      ],
+      "value": ""
+    }]
   }],
   "suites": [{
     "id": "64a1eaea-8c6e-4538-9f16-bb17aac25cc9",
@@ -729,7 +877,7 @@
     "persistSession": false,
     "parallel": false,
     "timeout": 300,
-    "tests": ["98400845-d3c6-49aa-be4c-f7113d1a8ea2"]
+    "tests": ["98400845-d3c6-49aa-be4c-f7113d1a8ea2", "8185e751-d0dc-4e41-9e43-b1d24cff338f"]
   }],
   "urls": ["https://papergames.io/"],
   "plugins": []
