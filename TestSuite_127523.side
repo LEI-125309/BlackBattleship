@@ -1,0 +1,1325 @@
+{
+  "id": "9517c488-52d9-4246-a27d-1c6883aa09b4",
+  "version": "2.0",
+  "name": "TestSuite_127523",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "98400845-d3c6-49aa-be4c-f7113d1a8ea2",
+    "name": "UserStoryTest9",
+    "commands": [{
+      "id": "3412963e-7506-4da7-8262-458247f1866b",
+      "comment": "Abrir a página do Battleship em inglês.",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fe3283c2-5462-4d1e-a97c-1bf58bc9d77a",
+      "comment": "Configurar as dimensões da janela para 552x694 píxeis.",
+      "command": "setWindowSize",
+      "target": "552x694",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b342816d-02d7-4bcc-96bb-003d07381a8e",
+      "comment": "Aceitar o consentimento de cookies.",
+      "command": "click",
+      "target": "css=.fc-cta-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "5d5fb295-2c8a-4307-9b7f-756542f1c601",
+      "comment": "Posicionar o cursor sobre o elemento frontal da opção de jogo.",
+      "command": "mouseOver",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9752e2e0-7f7e-49c8-8b35-2d1fc4b851a0",
+      "comment": "Retirar o cursor de o elemento frontal da opção de jogo.",
+      "command": "mouseOut",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ffafb485-1582-4348-bbf5-317c8e1f9c5c",
+      "comment": "Posicionar o cursor sobre a opção de jogo contra o robô.",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "79286f97-f754-4c57-8286-9acc47478b77",
+      "comment": "Retirar o cursor de a opção de jogo contra o robô.",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0622b5e8-1598-4ef3-9cdb-27e4f6db9040",
+      "comment": "Posicionar o cursor sobre a opção de jogo da primeira linha.",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(1) .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(1) .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "25418cc6-12bd-41c8-898b-ba3d8861abc8",
+      "comment": "Retirar o cursor de a opção de jogo da primeira linha.",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(1) .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(1) .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cf33d696-acf9-4e2d-ac57-f3992f5b663b",
+      "comment": "Clicar na área principal da página.",
+      "command": "click",
+      "target": "css=.col-lg-9",
+      "targets": [
+        ["css=.col-lg-9", "css:finder"],
+        ["xpath=//div/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8b0d98e4-3f1b-4022-a589-cecb5a0b5b30",
+      "comment": "Selecionar a opção de jogar contra o robô.",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"],
+        ["xpath=//span[contains(.,'Play vs robot')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0b1b1700-6027-4fb8-88d6-db07acc96f93",
+      "comment": "Introduzir o nome do jogador no campo de identificação.",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "diego"
+    }, {
+      "id": "d2bc2ea7-181c-4943-8b2e-f34fe8171cde",
+      "comment": "Confirmar o nome do jogador e iniciar a partida.",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "57f6979e-726f-4dd3-b9dc-d782e194d1c4",
+      "comment": "Posicionar o cursor sobre o botão de início da partida.",
+      "command": "mouseOver",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "979e42e0-25c3-4a58-b622-406b428af445",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "83bad0b2-9a5b-418a-920c-00100967362b",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a2c28566-521b-4dc8-a61b-18f3d5992425",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f0a2be68-6267-4553-b3e2-ba9891062995",
+      "comment": "Clicar no elemento da interface identificado pelo localizador gravado.",
+      "command": "click",
+      "target": "css=.d0dC4yb9mK0Wlo2N7owc > div",
+      "targets": [
+        ["css=.d0dC4yb9mK0Wlo2N7owc > div", "css:finder"],
+        ["xpath=//div[@id='slot-video']/span/span/div", "xpath:idRelative"],
+        ["xpath=//div/span/span/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e4cca70a-be37-45bd-987b-0ff949e16686",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7279a678-7d70-422b-bc05-caa0957efc75",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "cf32c6bb-ea36-4da4-bdc1-6c33a578223b",
+      "comment": "Posicionar o cursor sobre Míssil Grande.",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3)",
+      "targets": [
+        ["css=.weapon-button:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e98fd395-8b25-4260-bb36-4cb6b95cde88",
+      "comment": "Retirar o cursor de Míssil Grande.",
+      "command": "mouseOut",
+      "target": "css=.weapon-button:nth-child(3)",
+      "targets": [
+        ["css=.weapon-button:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5140f8f5-acb8-4bb5-9f95-bebd1229f855",
+      "comment": "Selecionar a arma Míssil Grande.",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=//img[@alt='missile']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ffdabee6-f01f-424c-b3ec-7962b1a0047d",
+      "comment": "Posicionar o cursor sobre Míssil Grande.",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=//img[@alt='missile']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6b50c140-9176-4b64-ba76-bef8069043b9",
+      "comment": "Efetuar o disparo na célula de coordenadas 6-7 do tabuleiro.",
+      "command": "click",
+      "target": "css=.cell-6-7 > .intersection",
+      "targets": [
+        ["css=.cell-6-7 > .intersection", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e7e64009-ee51-48c2-9093-ebeaba573e01",
+      "comment": "Clicar no botão da arma atualmente selecionada.",
+      "command": "click",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=//img[@alt='default']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[4]/img", "xpath:idRelative"],
+        ["xpath=//button[4]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ba850edc-08cd-4eac-a07f-d933ea55e04f",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b6d03653-c956-4a0f-9c7a-ea6b38c01410",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e82d9be8-ff48-42e0-9efe-c450f479f071",
+      "comment": "Validar o aparecimento de um presente no tabuleiro do adversário.",
+      "command": "assertElementPresent",
+      "target": "css=.fa-question",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bd511f6d-e522-4807-84c7-d46ebd7b1334",
+      "comment": "Clicar no ponto de interrogação para recolher o presente disponível.",
+      "command": "click",
+      "target": "css=.fa-question > path",
+      "targets": [
+        ["css=.fa-question > path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "1d8faff6-d086-4a1c-acad-67b7d2bdcebf",
+      "comment": "Posicionar o cursor sobre Míssil Grande.",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3)",
+      "targets": [
+        ["css=.weapon-button:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "47fdbd15-bf7a-4948-8bcf-6e6add74c698",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "2acccb09-0a2e-45c6-badd-ef10a65a45dc",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "9b7ba955-3e9e-4d33-b37b-2ec90d8a3645",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "86932585-1ef1-4434-817c-37ed5d830ba9",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "1333b9c8-7646-4a19-b810-3319f223827a",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "2a87980a-8871-407a-b703-c268c592975f",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3af05918-aff0-4c49-a72c-a098b4454628",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "9907ea5c-b3d4-4ca6-819b-eed5ca995c85",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b96d8cab-48d3-4226-839e-1dc9714a6b4a",
+      "comment": "Retirar o cursor de a arma selecionada.",
+      "command": "mouseOut",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4d661d25-c0bf-4ecb-ab3d-f53cdb9189a8",
+      "comment": "Clicar no botão da arma atualmente selecionada.",
+      "command": "click",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=//img[@alt='default']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[4]/img", "xpath:idRelative"],
+        ["xpath=//button[4]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e9da7da0-e3ff-4a64-85c0-6f85eef770de",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e60a8286-1f16-4d8a-ba5d-63984eb538e2",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "fffee639-2865-4997-a9b9-ee00695b8000",
+      "comment": "Clicar no botão da arma atualmente selecionada.",
+      "command": "click",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=//img[@alt='default']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[4]/img", "xpath:idRelative"],
+        ["xpath=//button[4]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "03cae496-0ac0-4e5d-a491-735e8fbd3924",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d7ddd3f1-62ac-4c27-b33f-442539cc6880",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "557f4afd-3a2e-44a3-a8fe-c1cdbb62001e",
+      "comment": "Clicar no ponto de interrogação para recolher o presente disponível.",
+      "command": "click",
+      "target": "css=.fa-question > path",
+      "targets": [
+        ["css=.fa-question > path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "d64fa2e1-a7e5-45f7-b5b0-ac5686f91f81",
+      "comment": "Selecionar a arma Chuva de Mísseis.",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(2) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(2) > img", "css:finder"],
+        ["xpath=(//img[@alt='fragment-bomb'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[2]/img", "xpath:idRelative"],
+        ["xpath=//button[2]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "48d225b7-ab25-4aca-a554-e127e6e0f6d5",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "da93933e-5e47-40eb-bc59-62ab4fb3a382",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8d22e17b-d0e4-4313-9581-0247d324c0c4",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "b5d84746-e66c-44dc-832f-517a78f1010c",
+      "comment": "Posicionar o cursor sobre Míssil Grande.",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2d5267f6-9dbc-4a14-93d3-53621f2baf21",
+      "comment": "Selecionar a arma Míssil Grande.",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cdb1c54c-95b3-4384-90cf-dcba23b962c8",
+      "comment": "Retirar o cursor de a arma selecionada.",
+      "command": "mouseOut",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6ad2d95c-b204-4244-859e-1931dd523cfd",
+      "comment": "Efetuar o disparo na célula de coordenadas 1-1 do tabuleiro.",
+      "command": "click",
+      "target": "css=.cell-1-1 > .intersection",
+      "targets": [
+        ["css=.cell-1-1 > .intersection", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f2ae0bc3-ed30-4d4f-b2e7-cc7a2a802f28",
+      "comment": "Selecionar a arma Míssil Grande.",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b57413fc-8996-4a61-9c14-d0f8c3da7419",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"],
+        ["xpath=//button[contains(.,'1')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "2be49290-6292-45f2-bab6-0f73d1e1c6b6",
+      "comment": "Efetuar o disparo na célula de coordenadas 4-1 do tabuleiro.",
+      "command": "click",
+      "target": "css=.cell-4-1 > .intersection",
+      "targets": [
+        ["css=.cell-4-1 > .intersection", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5b9c37ec-40f2-48e2-9416-46d11a395619",
+      "comment": "Clicar no botão da arma atualmente selecionada.",
+      "command": "click",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=//img[@alt='default']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[4]/img", "xpath:idRelative"],
+        ["xpath=//button[4]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1d4cac07-aacf-4979-90c2-25d9d7b4dd53",
+      "comment": "Posicionar o cursor sobre Míssil Grande.",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3)",
+      "targets": [
+        ["css=.weapon-button:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "24b50a4e-7bbb-44ee-bb8b-9580815c8a2e",
+      "comment": "Efetuar o disparo na célula de coordenadas 7-0 do tabuleiro.",
+      "command": "click",
+      "target": "css=.cell-7-0 > .hover",
+      "targets": [
+        ["css=.cell-7-0 > .hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "27c92f2f-b334-4176-b116-0e7e3fa0fc44",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1c1dc050-42fd-4d4e-8e6d-de603d151062",
+      "comment": "Clicar no botão da arma atualmente selecionada.",
+      "command": "click",
+      "target": "css=.is-selected > img",
+      "targets": [
+        ["css=.is-selected > img", "css:finder"],
+        ["xpath=//img[@alt='default']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[4]/img", "xpath:idRelative"],
+        ["xpath=//button[4]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "046ec211-652a-4b0f-91c9-a7b2ce627fdc",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "250312e2-1244-4fd4-af01-92e87ac06773",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c6a864eb-26c5-427d-bc61-8c6d1b893215",
+      "comment": "Clicar no ponto de interrogação para recolher o presente disponível.",
+      "command": "click",
+      "target": "css=.fa-question",
+      "targets": [
+        ["css=.fa-question", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e86ed274-1cce-4bcd-8496-4a61b6055bc3",
+      "comment": "Clicar na área de conteúdo com deslocamento da interface.",
+      "command": "click",
+      "target": "css=.scrollable-flex",
+      "targets": [
+        ["css=.scrollable-flex", "css:finder"],
+        ["xpath=//pg-game-stage/div/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f9877aae-f7c3-4c3a-9705-2d7e4ac0a30d",
+      "comment": "Clicar na área de conteúdo com deslocamento da interface.",
+      "command": "click",
+      "target": "css=.scrollable-flex",
+      "targets": [
+        ["css=.scrollable-flex", "css:finder"],
+        ["xpath=//pg-game-stage/div/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5f83ab5e-4d18-40d0-9b5f-1cc10614f280",
+      "comment": "Efetuar o disparo na célula de coordenadas 3-8 do tabuleiro.",
+      "command": "click",
+      "target": "css=.cell-3-8 .target",
+      "targets": [
+        ["css=.cell-3-8 .target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7f53af1a-a1c4-4a9e-8ed7-edf225a1c6af",
+      "comment": "Disparar sobre o ponto de interrogação para recolher um presente.",
+      "command": "click",
+      "target": "css=.fa-question > path",
+      "targets": [
+        ["css=.fa-question > path", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "8185e751-d0dc-4e41-9e43-b1d24cff338f",
+    "name": "UserStoryTest10",
+    "commands": [{
+      "id": "4559c84b-12a2-4ada-ab8f-9cd0b1079737",
+      "comment": "Abrir a página inicial do Papergames em português.",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "92c24bf4-6566-4fec-9179-92e113debf9d",
+      "comment": "Configurar as dimensões da janela para 573x741 píxeis.",
+      "command": "setWindowSize",
+      "target": "573x741",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "965820bd-d020-40b8-97c4-867e606a7460",
+      "comment": "Selecionar o jogo Battleship na página inicial.",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4306f63c-5f60-4057-9797-5693c5dca22a",
+      "comment": "Posicionar o cursor sobre a opção de jogo da primeira linha.",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(1) .front",
+      "targets": [
+        ["css=.w-100:nth-child(1) .front", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7b4fe635-d09a-464d-8ca6-53b46fefb31f",
+      "comment": "Retirar o cursor de a opção de jogo da primeira linha.",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(1) > .btn-lg > .front",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg > .front", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4e9784ec-6f7e-421d-8425-c3d9780f2534",
+      "comment": "Posicionar o cursor sobre a opção de jogo da primeira linha.",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(1) > .btn-lg .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "eb60a016-15c1-43b4-b5cd-3bd7c0021bd4",
+      "comment": "Retirar o cursor de a opção de jogo da primeira linha.",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(1) > .btn-lg .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a7c2e118-80c0-4ef4-8689-b1115261c1d6",
+      "comment": "Posicionar o cursor sobre a opção de jogo contra o robô.",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "746c73c7-642d-45a2-9713-23949b3bd58b",
+      "comment": "Selecionar a opção de jogar contra o robô.",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "51ccce81-9df8-4529-b972-f5ec2674c1bd",
+      "comment": "Retirar o cursor de a opção de jogo contra o robô.",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5a6c5f98-7c3a-427d-8114-1dddcdce10a7",
+      "comment": "Posicionar o cursor sobre a opção de jogo contra o robô.",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "675e5ff4-1ffe-4b8e-b13d-35f906f0d16c",
+      "comment": "Validar que o Míssil Grande está disponível para utilização.",
+      "command": "assertElementPresent",
+      "target": "css=#player_weapons button:has(img[alt='missile']):not([disabled])",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2882c0cd-6a37-4fd7-afbd-ed4306d21023",
+      "comment": "Selecionar a arma Míssil Grande.",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=//img[@alt='missile']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "eb3bc2bb-98a8-4314-8bf5-51f8c3d22d2f",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2796467c-645a-4d6c-bc34-4f865b9e8c50",
+      "comment": "Efetuar o disparo na célula de coordenadas 5-4 do tabuleiro.",
+      "command": "click",
+      "target": "css=.cell-5-4 > .hover",
+      "targets": [
+        ["css=.cell-5-4 > .hover", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "14a447d1-da6a-4546-8872-61c5b9797a7b",
+    "name": "UserStoryTest11",
+    "commands": [{
+      "id": "58b75396-897f-4e2c-9ab4-29279e252106",
+      "comment": "Abrir a página inicial do Papergames em português.",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b759427d-7d81-4bd3-9ecb-a0ee1a978492",
+      "comment": "Configurar as dimensões da janela para 729x743 píxeis.",
+      "command": "setWindowSize",
+      "target": "729x743",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f76ad0e0-0d66-4dc7-b974-5af422fca99d",
+      "comment": "Selecionar o jogo Battleship na página inicial.",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8c5afa56-f2a4-4fcc-b20c-810da16dbfb2",
+      "comment": "Posicionar o cursor sobre a opção de jogo da primeira linha.",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(1) > .btn-lg > .edge",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg > .edge", "css:finder"],
+        ["xpath=//app-juicy-button/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a8b07d59-a139-4c48-b8d8-b7c493d3c4e5",
+      "comment": "Posicionar o cursor sobre a opção de jogo contra o robô.",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4bfc7584-dd64-4709-bd16-022e428bff07",
+      "comment": "Retirar o cursor de a opção de jogo contra o robô.",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "101881aa-61f7-425d-97dd-238ae7010bc9",
+      "comment": "Selecionar a opção de jogar contra o robô.",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e5e6a616-3a38-4916-80ee-3947a4d59833",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "be0dd41a-4976-45dc-8d76-c38e1d0116ba",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "3c83c2d7-f732-4a08-8df6-69ac6ac2f851",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "468bc170-3618-498a-ab31-e8ee8cd7d801",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.ng-star-inserted:nth-child(7) > .null:nth-child(7) > .intersection",
+      "targets": [
+        ["css=.ng-star-inserted:nth-child(7) > .null:nth-child(7) > .intersection", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "69ff0ebf-e0d4-42c6-bc8c-842670be3890",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "31c3ec05-87ed-433a-95fd-80e2fd16d42a",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "eadf491f-24df-4997-90d4-01f1821e41f0",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "1cd2def7-82d1-4700-af88-4c57623bace7",
+      "comment": "Clicar no ponto de interrogação para recolher o presente disponível.",
+      "command": "click",
+      "target": "css=.fa-question",
+      "targets": [
+        ["css=.fa-question", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e852f149-202e-42af-8308-507da26ec70e",
+      "comment": "Validar que a Chuva de Mísseis está disponível para utilização.",
+      "command": "assertElementPresent",
+      "target": "css=#player_weapons button:has(img[alt='fragment-bomb']):not([disabled])",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2a8c36d5-41e3-4d34-94b4-c4249bb7b6e1",
+      "comment": "Selecionar a arma Chuva de Mísseis.",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(2) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(2) > img", "css:finder"],
+        ["xpath=(//img[@alt='fragment-bomb'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[2]/img", "xpath:idRelative"],
+        ["xpath=//button[2]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7ec04738-09af-46b0-ac79-f72b0e8a41d1",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[2]", "xpath:idRelative"],
+        ["xpath=//button[2]", "xpath:position"],
+        ["xpath=//button[contains(.,'1')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "84e209fc-3033-4351-9268-b1e906f0807d",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "54cbf432-8fd3-4c6d-ab77-5b9afe6a0392",
+    "name": "UserStoryTest12",
+    "commands": [{
+      "id": "8f07169d-ba8b-4af5-97b9-b4466c66c7b4",
+      "comment": "Abrir a página inicial do Papergames em português.",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6ebbdd8c-a5c4-4b47-8884-76ce8862d1e5",
+      "comment": "Configurar as dimensões da janela para 729x743 píxeis.",
+      "command": "setWindowSize",
+      "target": "729x743",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "32736fc2-40a0-49dc-a7db-776c7179c9a0",
+      "comment": "Selecionar o jogo Battleship na página inicial.",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "baca77c7-51eb-4081-a289-9797710b1ace",
+      "comment": "Posicionar o cursor sobre a opção de jogo contra o robô.",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .edge",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .edge", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "05dbfc42-b733-451c-9774-1c407e62bc6d",
+      "comment": "Retirar o cursor de a opção de jogo contra o robô.",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .edge",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .edge", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "102bf7c9-e26d-4cc1-a940-3e6046435133",
+      "comment": "Posicionar o cursor sobre a opção de jogo contra o robô.",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .edge",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .edge", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "44ce45ea-6517-49f8-8bd6-45bc9c428563",
+      "comment": "Retirar o cursor de a opção de jogo contra o robô.",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .edge",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .edge", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c5422fc7-d108-49ee-9848-b33cbf5de75c",
+      "comment": "Posicionar o cursor sobre a opção de jogo contra o robô.",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "95d829cd-29e7-458d-90f3-c8994e59a29d",
+      "comment": "Retirar o cursor de a opção de jogo contra o robô.",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "285a9fd2-4475-4092-a763-a17ee9094b76",
+      "comment": "Selecionar a opção de jogar contra o robô.",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "68bbecfb-4022-4804-b4f4-d606f2c24d4d",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "56b1c42d-0b36-4a17-a5c7-5222cd7c5a1d",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "4b83cdce-8376-49eb-b10d-e53473490094",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f5b66924-2d6c-4e81-8d21-31b508617144",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "15907baa-3d4a-4638-9f56-16d376fb05f9",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a586ce49-82f2-417b-b1d5-b437ccaa3f09",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "aca39b9b-1bfd-45b9-9970-29dbd000fef8",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "537f3c3f-e99e-4adb-88f4-301d080b8ce7",
+      "comment": "Clicar no ponto de interrogação para recolher o presente disponível.",
+      "command": "click",
+      "target": "css=.fa-question",
+      "targets": [
+        ["css=.fa-question", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "02f09f0d-b606-4a4e-8091-36cb76679877",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "ef95e48f-cafb-4a4e-8f73-0da989a5424a",
+      "comment": "Efetuar um disparo no elemento de alvo do tabuleiro.",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "6c2be4af-29b8-46d5-ab84-ec00be5d4872",
+      "comment": "Clicar no ponto de interrogação para recolher o presente disponível.",
+      "command": "click",
+      "target": "css=.fa-question",
+      "targets": [
+        ["css=.fa-question", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "709119ba-7731-43aa-b492-92684d2c52cf",
+      "comment": "Validar que o Míssil Nuclear está disponível para utilização.",
+      "command": "assertElementPresent",
+      "target": "css=#player_weapons button:has(img[alt='nuclear-bomb']):not([disabled])",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "56f18351-1da5-4c9a-ac7b-e5c8f5c4566e",
+      "comment": "Selecionar a arma Míssil Nuclear.",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(1) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(1) > img", "css:finder"],
+        ["xpath=(//img[@alt='nuclear-bomb'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button/img", "xpath:idRelative"],
+        ["xpath=//button/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5adbadff-a9dc-4e3c-8494-f0502a590dcd",
+      "comment": "Posicionar o cursor sobre a arma selecionada.",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button", "xpath:idRelative"],
+        ["xpath=//div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'1')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0dcc3bd3-6b71-461b-879d-00591bb23290",
+      "comment": "Efetuar o disparo na célula de coordenadas 2-6 do tabuleiro.",
+      "command": "click",
+      "target": "css=.cell-2-6 > .hover",
+      "targets": [
+        ["css=.cell-2-6 > .hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "de4b298e-5216-423b-a257-1daa736f6db9",
+      "comment": "Posicionar o cursor sobre o menu da interface.",
+      "command": "mouseOver",
+      "target": "css=.mat-mdc-menu-trigger:nth-child(2) > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.mat-mdc-menu-trigger:nth-child(2) > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-room-emojis/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1f8f389b-7d83-42f7-bedc-16e87b47ef01",
+      "comment": "Retirar o cursor de o menu da interface.",
+      "command": "mouseOut",
+      "target": "css=.mat-mdc-menu-trigger:nth-child(2) > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.mat-mdc-menu-trigger:nth-child(2) > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-room-emojis/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "64a1eaea-8c6e-4538-9f16-bb17aac25cc9",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["98400845-d3c6-49aa-be4c-f7113d1a8ea2", "8185e751-d0dc-4e41-9e43-b1d24cff338f", "14a447d1-da6a-4546-8872-61c5b9797a7b", "54cbf432-8fd3-4c6d-ab77-5b9afe6a0392"]
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
