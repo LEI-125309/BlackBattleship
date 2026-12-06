@@ -1051,6 +1051,266 @@
       ],
       "value": ""
     }]
+  }, {
+    "id": "54cbf432-8fd3-4c6d-ab77-5b9afe6a0392",
+    "name": "UserStoryTest12",
+    "commands": [{
+      "id": "8f07169d-ba8b-4af5-97b9-b4466c66c7b4",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6ebbdd8c-a5c4-4b47-8884-76ce8862d1e5",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "729x743",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "32736fc2-40a0-49dc-a7db-776c7179c9a0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "baca77c7-51eb-4081-a289-9797710b1ace",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .edge",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .edge", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "05dbfc42-b733-451c-9774-1c407e62bc6d",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .edge",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .edge", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "102bf7c9-e26d-4cc1-a940-3e6046435133",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .edge",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .edge", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "44ce45ea-6517-49f8-8bd6-45bc9c428563",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .edge",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .edge", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c5422fc7-d108-49ee-9848-b33cbf5de75c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "95d829cd-29e7-458d-90f3-c8994e59a29d",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "285a9fd2-4475-4092-a763-a17ee9094b76",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "68bbecfb-4022-4804-b4f4-d606f2c24d4d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[4]", "xpath:idRelative"],
+        ["xpath=//button[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "56b1c42d-0b36-4a17-a5c7-5222cd7c5a1d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "4b83cdce-8376-49eb-b10d-e53473490094",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f5b66924-2d6c-4e81-8d21-31b508617144",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "15907baa-3d4a-4638-9f56-16d376fb05f9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a586ce49-82f2-417b-b1d5-b437ccaa3f09",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "aca39b9b-1bfd-45b9-9970-29dbd000fef8",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "537f3c3f-e99e-4adb-88f4-301d080b8ce7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question",
+      "targets": [
+        ["css=.fa-question", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "02f09f0d-b606-4a4e-8091-36cb76679877",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "ef95e48f-cafb-4a4e-8f73-0da989a5424a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "6c2be4af-29b8-46d5-ab84-ec00be5d4872",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question",
+      "targets": [
+        ["css=.fa-question", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "709119ba-7731-43aa-b492-92684d2c52cf",
+      "comment": "Validar que o Míssil Nuclear está disponível para utilização.",
+      "command": "assertElementPresent",
+      "target": "css=#player_weapons button:has(img[alt='nuclear-bomb']):not([disabled])",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "56f18351-1da5-4c9a-ac7b-e5c8f5c4566e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(1) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(1) > img", "css:finder"],
+        ["xpath=(//img[@alt='nuclear-bomb'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button/img", "xpath:idRelative"],
+        ["xpath=//button/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5adbadff-a9dc-4e3c-8494-f0502a590dcd",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button", "xpath:idRelative"],
+        ["xpath=//div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'1')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0dcc3bd3-6b71-461b-879d-00591bb23290",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-2-6 > .hover",
+      "targets": [
+        ["css=.cell-2-6 > .hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "de4b298e-5216-423b-a257-1daa736f6db9",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.mat-mdc-menu-trigger:nth-child(2) > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.mat-mdc-menu-trigger:nth-child(2) > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-room-emojis/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1f8f389b-7d83-42f7-bedc-16e87b47ef01",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.mat-mdc-menu-trigger:nth-child(2) > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.mat-mdc-menu-trigger:nth-child(2) > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-room-emojis/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }]
   }],
   "suites": [{
     "id": "64a1eaea-8c6e-4538-9f16-bb17aac25cc9",
@@ -1058,7 +1318,7 @@
     "persistSession": false,
     "parallel": false,
     "timeout": 300,
-    "tests": ["98400845-d3c6-49aa-be4c-f7113d1a8ea2", "8185e751-d0dc-4e41-9e43-b1d24cff338f", "14a447d1-da6a-4546-8872-61c5b9797a7b"]
+    "tests": ["98400845-d3c6-49aa-be4c-f7113d1a8ea2", "8185e751-d0dc-4e41-9e43-b1d24cff338f", "14a447d1-da6a-4546-8872-61c5b9797a7b", "54cbf432-8fd3-4c6d-ab77-5b9afe6a0392"]
   }],
   "urls": ["https://papergames.io/"],
   "plugins": []
