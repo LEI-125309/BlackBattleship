@@ -870,6 +870,187 @@
       ],
       "value": ""
     }]
+  }, {
+    "id": "14a447d1-da6a-4546-8872-61c5b9797a7b",
+    "name": "UserStoryTest11",
+    "commands": [{
+      "id": "58b75396-897f-4e2c-9ab4-29279e252106",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b759427d-7d81-4bd3-9ecb-a0ee1a978492",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "729x743",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f76ad0e0-0d66-4dc7-b974-5af422fca99d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8c5afa56-f2a4-4fcc-b20c-810da16dbfb2",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(1) > .btn-lg > .edge",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg > .edge", "css:finder"],
+        ["xpath=//app-juicy-button/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a8b07d59-a139-4c48-b8d8-b7c493d3c4e5",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4bfc7584-dd64-4709-bd16-022e428bff07",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "101881aa-61f7-425d-97dd-238ae7010bc9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e5e6a616-3a38-4916-80ee-3947a4d59833",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "be0dd41a-4976-45dc-8d76-c38e1d0116ba",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "3c83c2d7-f732-4a08-8df6-69ac6ac2f851",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "468bc170-3618-498a-ab31-e8ee8cd7d801",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ng-star-inserted:nth-child(7) > .null:nth-child(7) > .intersection",
+      "targets": [
+        ["css=.ng-star-inserted:nth-child(7) > .null:nth-child(7) > .intersection", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "69ff0ebf-e0d4-42c6-bc8c-842670be3890",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "31c3ec05-87ed-433a-95fd-80e2fd16d42a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "eadf491f-24df-4997-90d4-01f1821e41f0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "1cd2def7-82d1-4700-af88-4c57623bace7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question",
+      "targets": [
+        ["css=.fa-question", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e852f149-202e-42af-8308-507da26ec70e",
+      "comment": "Validar que a Chuva de Mísseis está disponível para utilização.",
+      "command": "assertElementPresent",
+      "target": "css=#player_weapons button:has(img[alt='fragment-bomb']):not([disabled])",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2a8c36d5-41e3-4d34-94b4-c4249bb7b6e1",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(2) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(2) > img", "css:finder"],
+        ["xpath=(//img[@alt='fragment-bomb'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[2]/img", "xpath:idRelative"],
+        ["xpath=//button[2]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7ec04738-09af-46b0-ac79-f72b0e8a41d1",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[2]", "xpath:idRelative"],
+        ["xpath=//button[2]", "xpath:position"],
+        ["xpath=//button[contains(.,'1')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "84e209fc-3033-4351-9268-b1e906f0807d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }]
   }],
   "suites": [{
     "id": "64a1eaea-8c6e-4538-9f16-bb17aac25cc9",
@@ -877,7 +1058,7 @@
     "persistSession": false,
     "parallel": false,
     "timeout": 300,
-    "tests": ["98400845-d3c6-49aa-be4c-f7113d1a8ea2", "8185e751-d0dc-4e41-9e43-b1d24cff338f"]
+    "tests": ["98400845-d3c6-49aa-be4c-f7113d1a8ea2", "8185e751-d0dc-4e41-9e43-b1d24cff338f", "14a447d1-da6a-4546-8872-61c5b9797a7b"]
   }],
   "urls": ["https://papergames.io/"],
   "plugins": []
