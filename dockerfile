@@ -1,6 +1,7 @@
 # Usa uma imagem base do Java 17 (ou 21, dependendo da versão do vosso projeto)
 FROM eclipse-temurin:21-jre-alpine
 
+
 # Cria um diretório de trabalho dentro do contentor
 WORKDIR /app
 
